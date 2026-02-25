@@ -19,7 +19,7 @@ import java.util.List;
  */
 public class BoardDAO {
 
-    // Constants for validation of fields
+    // Constants for validation of field
     private static final int MAX_BOARD_NAME_LENGTH = 100;
     private static final int MAX_DESCRIPTION_LENGTH = 1000;
     private static final String[] VALID_VISIBILITY = {"public", "private"};
