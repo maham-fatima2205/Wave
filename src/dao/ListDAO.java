@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * US-09  – Create List
  * US-09a – Rename List
- * US-09b – Delete List
+ * US-09b – Delete Lists
  * US-09c – Reorder Lists
  */
 public class ListDAO {
