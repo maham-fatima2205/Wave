@@ -8,7 +8,7 @@ import java.security.NoSuchAlgorithmException;
 
 public class UserDAO {
 
-    // Hash password using SHA-256
+    // Hash password using SHA-256 hashing
     private String hashPassword(String password) {
         try {
             MessageDigest md = MessageDigest.getInstance("SHA-256");
