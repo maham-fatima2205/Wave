@@ -10,7 +10,7 @@ import java.util.List;
 
 public class WorkspaceDAO {
 
-    // ── US-05: Create Workspace ──────────────────────────────────────────────
+    // ── US-05: Create Workspace ─────────────────────────────────────────────
     public Workspace createWorkspace(String name, int ownerId) {
         String query = "INSERT INTO workspaces (name, owner_id) VALUES (?, ?)";
         try (Connection conn = DatabaseConnection.getConnection();
