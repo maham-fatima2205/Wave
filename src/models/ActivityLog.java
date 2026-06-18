@@ -7,7 +7,7 @@ public class ActivityLog {
     private String action;
     private String createdAt;
 
-    // Transient
+    
     private String username;
     private String fullName;
 
